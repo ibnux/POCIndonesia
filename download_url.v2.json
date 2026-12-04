@@ -1,78 +1,83 @@
 {
 	"com.ibnux.pocindonesia": {
 		"name": "INDONESIA",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocindonesia-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocindonesia-release_115.apk"
 	},
 	"com.ibnux.pocindonesia.osaka": {
 		"name": "INDONESIA OSAKA",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocindonesiaosaka-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocindonesiaosaka-release_115.apk"
 	},
 	"com.ibnux.pocind": {
 		"name": "POC IND",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocind-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocind-release_115.apk"
 	},
 	"com.ibnux.pocid.partner": {
 		"name": "POC ID PARTNER",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocidpartner-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocidpartner-release_115.apk"
 	},
 	"com.ibnux.pocbanten": {
 		"name": "BANTEN",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocbanten-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocbanten-release_115.apk"
 	},
 	"com.ibnux.poc.dekgus": {
 		"name": "DEKGUS",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/dekgus-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/dekgus-release_115.apk"
 	},
 	"com.ibnux.poc.kom2bali": {
 		"name": "KOM2BALI",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/kom2bali-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/kom2bali-release_115.apk"
 	},
 	"com.ibnux.poc.asf": {
 		"name": "ASF NUSANTARA",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/asf-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/asf-release_115.apk"
 	},
 	"com.ibnux.poc.rapi.kutim": {
 		"name": "RAPI KUTIM",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/rapikutim-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/rapikutim-release_115.apk"
 	},
 	"com.ibnux.poc.btb.baznas": {
 		"name": "BTB BAZNAS",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/btbbaznas-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/btbbaznas-release_115.apk"
 	},
 	"com.ibnux.poc.sht.poc": {
 		"name": "SHT POC COMMUNITY",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/shtpoc-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/shtpoc-release_115.apk"
 	},
 	"com.ibnux.poc.global": {
 		"name": "POC GLOBAL",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocglobal-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocglobal-release_115.apk"
 	},
 	"com.loudtalks": {
 		"name": "POC Indonesia Loudtalks",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/loudtalks-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/loudtalks-release_115.apk"
 	},
 	"com.ibnux.poc.lite": {
 		"name": "POC NUX",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocnux-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocnux-release_115.apk"
 	},
 	"com.ibnux.poc.bisnis": {
 		"name": "POC BISNIS/PARTNER",
-		"version": 114,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/114/pocbisnis-release_114.apk"
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/pocbisnis-release_115.apk"
+	},
+	"com.ibnux.pocindcompanion": {
+		"name": "POC INDONESIA COMPANION",
+		"version": 115,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/115/POC_Companion_2026.12.4.apk"
 	},
 	"com.ibnux.launcher": {
 		"name": "Nux Launcher",
