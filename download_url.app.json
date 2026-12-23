@@ -1,48 +1,48 @@
 {
 	"com.ibnux.pocindonesia": {
 		"name": "INDONESIA",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocindonesia-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocindonesia-release_117.apk"
 	},
 	"com.ibnux.pocindonesia.osaka": {
 		"name": "INDONESIA OSAKA",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocindonesiaosaka-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocindonesiaosaka-release_117.apk"
 	},
 	"com.ibnux.pocbanten": {
 		"name": "BANTEN",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocbanten-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocbanten-release_117.apk"
 	},
 	"com.ibnux.poc.global": {
 		"name": "POC GLOBAL",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocglobal-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocglobal-release_117.apk"
 	},
 	"com.loudtalks": {
 		"name": "POC Indonesia Loudtalks",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/loudtalks-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/loudtalks-release_117.apk"
 	},
 	"com.ibnux.pocind": {
 		"name": "POC IND",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocind-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocind-release_117.apk"
 	},
 	"com.ibnux.pocid.partner": {
 		"name": "POC ID PARTNER",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocidpartner-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocidpartner-release_117.apk"
 	},
 	"com.ibnux.poc.lite": {
 		"name": "POC NUX",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocnux-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocnux-release_117.apk"
 	},
 	"com.ibnux.poc.bisnis": {
 		"name": "POC BISNIS/PARTNER DEMO",
-		"version": 116,
-		"url": "https://github.com/ibnux/POCIndonesia/releases/download/116/pocbisnis-release_116.apk"
+		"version": 117,
+		"url": "https://github.com/ibnux/POCIndonesia/releases/download/117/pocbisnis-release_117.apk"
 	},
 	"com.ibnux.pocindcompanion": {
 		"name": "POC INDONESIA COMPANION",
